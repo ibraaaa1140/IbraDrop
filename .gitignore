@@ -1,0 +1,11 @@
+# Build artifacts & IDE
+bin/
+obj/
+obj-build/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# Output build lokal (versi rilis dibagikan lewat GitHub Releases / build.ps1)
+dist/
